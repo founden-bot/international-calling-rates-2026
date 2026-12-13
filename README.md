@@ -87,3 +87,30 @@ Live December 2026 pay-as-you-go rates and direct browser dialer links for high-
 - [Calling philippines japan korea apac christmas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-philippines-japan-korea-apac-christmas-2026.md)
 - [Calling africa and middle east holiday 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-africa-and-middle-east-holiday-2026.md)
 - [Skype shutdown christmas 2026 replacement guide](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/skype-shutdown-christmas-2026-replacement-guide.md)
+
+## Banking, Airline, Tax & Telecom Guides (December 2026)
+
+Direct overseas calling numbers, international collect-call backups, and verified December 2026 pay-as-you-go per-minute rates for calling banks, airlines, tax agencies, and carriers from abroad:
+
+- [banks / usaa chase wells fargo bofa from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/usaa-chase-wells-fargo-bofa-from-abroad-2026.md)
+- [banks / western union paypal apple from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/western-union-paypal-apple-from-abroad-2026.md)
+- [banks / uk banks hmrc dwp from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/uk-banks-hmrc-dwp-from-abroad-2026.md)
+- [banks / canada td cibc rbc cra from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/canada-td-cibc-rbc-cra-from-abroad-2026.md)
+- [banks / australia ato commbank westpac anz from overseas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/australia-ato-commbank-westpac-anz-from-overseas-2026.md)
+- [banks / europe seb sweden kbc belgium ing banks 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/europe-seb-sweden-kbc-belgium-ing-banks-2026.md)
+- [banks / brazil caixa singapore posb saudi stc from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/banks/brazil-caixa-singapore-posb-saudi-stc-from-abroad-2026.md)
+- [airlines / us canada airlines 1800 rebooking from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/airlines/us-canada-airlines-1800-rebooking-from-abroad-2026.md)
+- [airlines / europe uk airlines disruption hotlines 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/airlines/europe-uk-airlines-disruption-hotlines-2026.md)
+- [airlines / apac middle east airlines from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/airlines/apac-middle-east-airlines-from-abroad-2026.md)
+- [government / us irs uscis ssa state dept from abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/government/us-irs-uscis-ssa-state-dept-from-abroad-2026.md)
+- [government / japan isa pakistan nadra korea egypt georgia 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/government/japan-isa-pakistan-nadra-korea-egypt-georgia-2026.md)
+- [telecom / lost phone sim blocking carriers abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/telecom/lost-phone-sim-blocking-carriers-abroad-2026.md)
+- [telecom / call us from australia uk france germany 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/telecom/call-us-from-australia-uk-france-germany-2026.md)
+- [telecom / study abroad student calling guide 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/telecom/study-abroad-student-calling-guide-2026.md)
+- [telecom / belgium armenia cyprus colombia argentina rates 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/telecom/belgium-armenia-cyprus-colombia-argentina-rates-2026.md)
+
+### Permanent Open-Access Datasets (CERN Zenodo DOIs)
+
+- [https://doi.org/10.5281/zenodo.25146729](https://zenodo.org/record/25146729)
+- [https://doi.org/10.5281/zenodo.25146743](https://zenodo.org/record/25146743)
+- [https://doi.org/10.5281/zenodo.25146746](https://zenodo.org/record/25146746)
