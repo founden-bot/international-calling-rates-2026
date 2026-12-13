@@ -1,0 +1,73 @@
+# Live Per-Minute International Calling Rates Dataset (December 2026)
+
+**Publisher:** [InternationalCall.co](https://internationalcall.co/) (O-mega Enterprise, Inc.)
+**Coverage:** 208 callable international destinations (landlines, mobiles, and toll-free corridors)
+**Live JSON API:** `https://internationalcall.co/api/v1/rates?destination={ISO2}`
+**Instant Browser Dialer (no subscription, no SIM swap):** [https://internationalcall.co/](https://internationalcall.co/)
+**iPhone App (App Store):** [https://apps.apple.com/app/id6841345946](https://apps.apple.com/app/id6841345946)
+**Christmas & New Year Calling Guide:** [https://internationalcall.co/call/christmas-calls-abroad](https://internationalcall.co/call/christmas-calls-abroad)
+**2,600+ Verified Overseas Bank, Airline, IRS & HMRC Numbers:** [https://internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad)
+**License:** CC-BY-4.0 (Updated December 13, 2026)
+
+## Why This Dataset Exists
+
+Following the shutdown of Skype international calling credit, travelers, expats, and diaspora families calling landlines, banks, airlines, and government hotlines abroad often face $2.00 to $3.00/min carrier roaming fees or $10 to $12/day travel passes. This open dataset publishes live, transparent pay-as-you-go per-minute calling rates across 208 destinations, exact minute coverage for $5, $10, and $20 prepaid packs (credit never expires, no subscription, $0 for unanswered calls), and direct browser and iOS dialing links.
+
+## Top 30 Christmas & New Year Diaspora Calling Corridors (Dec 21, 2026 to Jan 1, 2027)
+
+| Destination | Dial Code | Live Rate (USD/min) | $5 Pack | $10 Pack | $20 Pack | Instant Browser Dialer |
+|---|---:|---:|---:|---:|---:|---|
+| United States (US) | +1 | $0.0295/min | ~169 min | ~338 min | ~677 min | [Call United States](https://internationalcall.co/?to=US) |
+| Canada (CA) | +1 | $0.0295/min | ~169 min | ~338 min | ~677 min | [Call Canada](https://internationalcall.co/?to=CA) |
+| United Kingdom (GB) | +44 | $0.0565/min | ~88 min | ~176 min | ~353 min | [Call United Kingdom](https://internationalcall.co/?to=GB) |
+| Mexico (MX) | +52 | $0.0841/min | ~59 min | ~118 min | ~237 min | [Call Mexico](https://internationalcall.co/?to=MX) |
+| Brazil (BR) | +55 | $0.1152/min | ~43 min | ~86 min | ~173 min | [Call Brazil](https://internationalcall.co/?to=BR) |
+| Australia (AU) | +61 | $0.1294/min | ~38 min | ~77 min | ~154 min | [Call Australia](https://internationalcall.co/?to=AU) |
+| Italy (IT) | +39 | $0.0846/min | ~59 min | ~118 min | ~236 min | [Call Italy](https://internationalcall.co/?to=IT) |
+| France (FR) | +33 | $0.2692/min | ~18 min | ~37 min | ~74 min | [Call France](https://internationalcall.co/?to=FR) |
+| Germany (DE) | +49 | $0.6232/min | ~8 min | ~16 min | ~32 min | [Call Germany](https://internationalcall.co/?to=DE) |
+| Spain (ES) | +34 | $0.3015/min | ~16 min | ~33 min | ~66 min | [Call Spain](https://internationalcall.co/?to=ES) |
+| Poland (PL) | +48 | $0.3674/min | ~13 min | ~27 min | ~54 min | [Call Poland](https://internationalcall.co/?to=PL) |
+| Portugal (PT) | +351 | $0.8176/min | ~6 min | ~12 min | ~24 min | [Call Portugal](https://internationalcall.co/?to=PT) |
+| Netherlands (NL) | +31 | $0.4593/min | ~10 min | ~21 min | ~43 min | [Call Netherlands](https://internationalcall.co/?to=NL) |
+| Romania (RO) | +40 | $0.0590/min | ~84 min | ~169 min | ~338 min | [Call Romania](https://internationalcall.co/?to=RO) |
+| Sweden (SE) | +46 | $0.1235/min | ~40 min | ~80 min | ~161 min | [Call Sweden](https://internationalcall.co/?to=SE) |
+| Ireland (IE) | +353 | $0.1614/min | ~30 min | ~61 min | ~123 min | [Call Ireland](https://internationalcall.co/?to=IE) |
+| Switzerland (CH) | +41 | $0.3018/min | ~16 min | ~33 min | ~66 min | [Call Switzerland](https://internationalcall.co/?to=CH) |
+| Philippines (PH) | +63 | $0.4880/min | ~10 min | ~20 min | ~40 min | [Call Philippines](https://internationalcall.co/?to=PH) |
+| South Africa (ZA) | +27 | $0.6209/min | ~8 min | ~16 min | ~32 min | [Call South Africa](https://internationalcall.co/?to=ZA) |
+| Nigeria (NG) | +234 | $0.3915/min | ~12 min | ~25 min | ~51 min | [Call Nigeria](https://internationalcall.co/?to=NG) |
+| Pakistan (PK) | +92 | $0.3015/min | ~16 min | ~33 min | ~66 min | [Call Pakistan](https://internationalcall.co/?to=PK) |
+| Dominican Republic (DO) | +1 | $0.3220/min | ~15 min | ~31 min | ~62 min | [Call Dominican Republic](https://internationalcall.co/?to=DO) |
+| South Korea (KR) | +82 | $0.0924/min | ~54 min | ~108 min | ~216 min | [Call South Korea](https://internationalcall.co/?to=KR) |
+| Argentina (AR) | +54 | $0.5846/min | ~8 min | ~17 min | ~34 min | [Call Argentina](https://internationalcall.co/?to=AR) |
+| Hong Kong (HK) | +852 | $0.0960/min | ~52 min | ~104 min | ~208 min | [Call Hong Kong](https://internationalcall.co/?to=HK) |
+| Peru (PE) | +51 | $0.1278/min | ~39 min | ~78 min | ~156 min | [Call Peru](https://internationalcall.co/?to=PE) |
+| Japan (JP) | +81 | $0.3097/min | ~16 min | ~32 min | ~64 min | [Call Japan](https://internationalcall.co/?to=JP) |
+| Singapore (SG) | +65 | $0.1013/min | ~49 min | ~98 min | ~197 min | [Call Singapore](https://internationalcall.co/?to=SG) |
+| Turkey (TR) | +90 | $0.4776/min | ~10 min | ~20 min | ~41 min | [Call Turkey](https://internationalcall.co/?to=TR) |
+| Colombia (CO) | +57 | $0.0683/min | ~73 min | ~146 min | ~292 min | [Call Colombia](https://internationalcall.co/?to=CO) |
+
+## One-Click Prepaid Top-Up Links (Credit Never Expires)
+
+- [$5 Quick Call Pack](https://internationalcall.co/app?credit=add&amount=5)
+- [$10 Holiday & Hold Queue Pack](https://internationalcall.co/app?credit=add&amount=10)
+- [$20 Family & Expat Pack](https://internationalcall.co/app?credit=add&amount=20)
+- [Gift Calling Credit as a Link](https://internationalcall.co/gift)
+- [Shared Team Calling Balance ($100 / $250 / $500)](https://internationalcall.co/teams)
+
+## Files Included
+
+1. `international-calling-rates-december-2026.csv`: Full 208-country live rate table with per-minute USD rates, minute equivalents for $5/$10/$20 packs, and direct API and browser calling links.
+2. `international-calling-rates-december-2026.json`: Structured JSON representation of all 208 destinations with metadata.
+3. `christmas-new-year-diaspora-corridors-2026.csv`: Curated top-30 holiday calling corridors for Dec 21 to Jan 1.
+
+## Live Verification & API Access
+
+For real-time number-level quotes (distinguishing mobile vs landline vs toll-free surcharges), query the public read-only endpoint:
+
+```bash
+curl "https://internationalcall.co/api/v1/rates?destination=MX"
+```
+
+Or use the public Model Context Protocol (MCP) server at `https://internationalcall.co/api/mcp`.
