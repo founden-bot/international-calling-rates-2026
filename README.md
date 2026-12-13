@@ -71,3 +71,19 @@ curl "https://internationalcall.co/api/v1/rates?destination=MX"
 ```
 
 Or use the public Model Context Protocol (MCP) server at `https://internationalcall.co/api/mcp`.
+
+## 2026-2027 Holiday Corridor & Urgent Calling Guides
+
+Live December 2026 pay-as-you-go rates and direct browser dialer links for high-volume Christmas & New Year calling corridors:
+
+- [Calling airlines and banks abroad christmas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-airlines-and-banks-abroad-christmas-2026.md)
+- [Calling home from uk and europe christmas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-home-from-uk-and-europe-christmas-2026.md)
+- [Calling home from us and canada christmas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-home-from-us-and-canada-christmas-2026.md)
+- [Calling home from uae and australia christmas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-home-from-uae-and-australia-christmas-2026.md)
+- [Calling home on data only esim 2026 2027](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-home-on-data-only-esim-2026-2027.md)
+- [International students calling home guide 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/international-students-calling-home-guide-2026.md)
+- [Calling embassies tax and pensions abroad 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-embassies-tax-and-pensions-abroad-2026.md)
+- [Calling mexico and latin america nochebuena 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-mexico-and-latin-america-nochebuena-2026.md)
+- [Calling philippines japan korea apac christmas 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-philippines-japan-korea-apac-christmas-2026.md)
+- [Calling africa and middle east holiday 2026](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/calling-africa-and-middle-east-holiday-2026.md)
+- [Skype shutdown christmas 2026 replacement guide](https://github.com/founden-bot/international-calling-rates-2026/blob/main/corridors/skype-shutdown-christmas-2026-replacement-guide.md)
