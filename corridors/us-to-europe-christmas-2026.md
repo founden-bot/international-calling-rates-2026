@@ -1,7 +1,7 @@
 # Calling Europe From the US for Christmas & New Year 2026
 
 Verified December 14, 2026 live browser rates with European caller-ID routing:
-- **UK:** $0.03/min -> https://internationalcall.co/call/united-kingdom/from/united-states
+- **UK:** $0.03/min -> https://internationalcall.co/call/united-kingdom
 - **Germany (Heiligabend):** $0.05 land / $0.08 mob -> https://internationalcall.co/blog/call-germany-christmas-new-year-2026-lowest-browser-rates
 - **France (Reveillon/Noel):** $0.04 land / $0.07 mob -> https://internationalcall.co/blog/call-france-christmas-new-year-2026-lowest-browser-rates
 - **Spain & Portugal (Nochebuena):** $0.04/$0.09 & $0.03/$0.09 -> https://internationalcall.co/blog/call-spain-portugal-christmas-nochebuena-2026-browser-rates
