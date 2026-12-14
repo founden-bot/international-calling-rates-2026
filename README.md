@@ -70,3 +70,10 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
 - Plain-Text LLM Reference: https://internationalcall.co/llms.txt
 - Full Machine-Readable Reference: https://internationalcall.co/llms-full.txt
 - Archived International Dialing Codes Dataset (CC BY 4.0, Zenodo): https://doi.org/10.5281/zenodo.23105930
+
+## Verified 14 Dec 2026 Buyer-Intent Guides
+
+- [Christmas & New Year 2026: Verified Lowest EU & Holiday Calling Rates (14 Dec 2026)](guides/christmas-new-year-2026-europe-lowest-calling-rates.md)
+- [Call IRS, USCIS, HMRC, CRA, Finanzamt, Impots & Banks From Abroad Over Wi-Fi or eSIM](guides/call-irs-uscis-hmrc-banks-from-abroad-2026.md)
+- [How to Make Phone Calls With a Data-Only Travel eSIM or Over Wi-Fi](guides/data-only-esim-wifi-browser-calling-2026.md)
+- [Best Pay-As-You-Go Skype Credit Replacement for Calling Landlines & Mobiles (2026 Benchmark)](guides/skype-credit-replacement-browser-dialers-2026.md)
