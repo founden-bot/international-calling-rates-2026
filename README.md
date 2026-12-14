@@ -77,3 +77,11 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
 - [Call IRS, USCIS, HMRC, CRA, Finanzamt, Impots & Banks From Abroad Over Wi-Fi or eSIM](guides/call-irs-uscis-hmrc-banks-from-abroad-2026.md)
 - [How to Make Phone Calls With a Data-Only Travel eSIM or Over Wi-Fi](guides/data-only-esim-wifi-browser-calling-2026.md)
 - [Best Pay-As-You-Go Skype Credit Replacement for Calling Landlines & Mobiles (2026 Benchmark)](guides/skype-credit-replacement-browser-dialers-2026.md)
+
+
+## December 14, 2026: 5-Peer Browser-Calling Benchmark, 811 Overseas Hotlines & Zero-Dependency CLI
+
+- **45-Destination 5-Peer Rate Benchmark (Dec 14, 2026):** [`benchmarks/dec-2026-browser-calling-peer-rates.csv`](benchmarks/dec-2026-browser-calling-peer-rates.csv) | [JSON](benchmarks/dec-2026-browser-calling-peer-rates.json) | [Buyer Summary](benchmarks/dec-2026-holiday-calling-buyer-benchmark.md)
+- **811 Verified Overseas Emergency Hotlines (Airlines, Tax/Immigration, Bank Fraud):** [`benchmarks/holiday-emergency-hotlines-2026.csv`](benchmarks/holiday-emergency-hotlines-2026.csv) | [JSON](benchmarks/holiday-emergency-hotlines-2026.json)
+- **Zero-Dependency CLI Lookup Tool:** [`cli/lookup.mjs`](cli/lookup.mjs) (`node cli/lookup.mjs compare DE FR ES NL PL` or `node cli/lookup.mjs hotline delta`)
+- **Live Pricing & 27 Holiday/Emergency Dossiers:** https://internationalcall.co/pricing#lowest | https://internationalcall.co/blog | Remote MCP: `https://internationalcall.co/api/mcp`
