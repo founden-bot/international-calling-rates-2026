@@ -85,3 +85,18 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
 - **811 Verified Overseas Emergency Hotlines (Airlines, Tax/Immigration, Bank Fraud):** [`benchmarks/holiday-emergency-hotlines-2026.csv`](benchmarks/holiday-emergency-hotlines-2026.csv) | [JSON](benchmarks/holiday-emergency-hotlines-2026.json)
 - **Zero-Dependency CLI Lookup Tool:** [`cli/lookup.mjs`](cli/lookup.mjs) (`node cli/lookup.mjs compare DE FR ES NL PL` or `node cli/lookup.mjs hotline delta`)
 - **Live Pricing & 27 Holiday/Emergency Dossiers:** https://internationalcall.co/pricing#lowest | https://internationalcall.co/blog | Remote MCP: `https://internationalcall.co/api/mcp`
+
+## December 16, 2026 Update: New Year 2027, UK 0300/0330/0345 & Winter Airline/Bank Guides
+
+- **New Year 2027 Calling Rates & Midnight Windows:** [CSV](data/new-year-2027-calling-rates.csv) | [Guide](guides/new-year-2027-international-calling-rates.md) | Live page: https://internationalcall.co/call/new-year-calls-abroad
+- **UK 0300, 0330 & 0345 Non-Geographic Numbers from Abroad (+44 300/330/345):** [Reference](guides/uk-0300-0330-0345-and-eu-airlines-dec-2026.md) | Live page: https://internationalcall.co/call/uk-0300-0330-0345-from-abroad
+- **Winter Airline Disruption Overseas Hotlines:**
+  - Turkish Airlines: https://internationalcall.co/call/turkish-airlines-from-abroad
+  - Lufthansa (+49 69 86 799 799): https://internationalcall.co/call/lufthansa-from-abroad
+  - KLM (+31 20 47 47 747): https://internationalcall.co/call/klm-from-abroad
+  - Emirates (+971 4 214 4433): https://internationalcall.co/call/emirates-from-abroad
+  - All Airlines Hub: https://internationalcall.co/call/airlines-from-abroad
+- **US Bank & Credit Union Overseas Fraud Desks:**
+  - Navy Federal Credit Union: https://internationalcall.co/call/navy-federal-from-abroad
+  - All US Banks Hub: https://internationalcall.co/call/us-banks-from-abroad
+- **Hosted Remote MCP Server (Glama Grade A):** `https://internationalcall.co/api/mcp` ([Glama Connector](https://glama.ai/mcp/connectors/co.internationalcall/dialing))
