@@ -103,3 +103,4 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
 
 ### December 17, 2026 Update: 15 Holiday Airline Rebooking Hubs & 6 New Diaspora Corridors
 - [Holiday Airline Rebooking & Diaspora Calling Corridors (2026-2027)](guides/holiday-airline-rebooking-and-diaspora-corridors-2026-2027.md): Air France, Qatar Airways, Qantas, Singapore Airlines, Ryanair, Iberia, plus UAE, South Africa, Thailand, Vietnam, Nigeria, and Ukraine calling corridors and $5/$10/$25/$50/$100 + Auto-Reload + $50-$500 team/family balances.
+- [Year-End US & UK Banking, HealthCare.gov Open Enrollment & Winter Airline Hotlines (2026-2027)](guides/year-end-banking-healthcare-and-airline-hotlines-2026-2027.md): HealthCare.gov (1-800-318-2596), Charles Schwab, Fidelity, USAA, HSBC UK & Expat, Barclays, Southwest Airlines, WestJet, Virgin Atlantic, and easyJet (19 dedicated airline hubs total).
