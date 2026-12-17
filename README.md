@@ -100,3 +100,6 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
   - Navy Federal Credit Union: https://internationalcall.co/call/navy-federal-from-abroad
   - All US Banks Hub: https://internationalcall.co/call/us-banks-from-abroad
 - **Hosted Remote MCP Server (Glama Grade A):** `https://internationalcall.co/api/mcp` ([Glama Connector](https://glama.ai/mcp/connectors/co.internationalcall/dialing))
+
+### December 17, 2026 Update: 15 Holiday Airline Rebooking Hubs & 6 New Diaspora Corridors
+- [Holiday Airline Rebooking & Diaspora Calling Corridors (2026-2027)](guides/holiday-airline-rebooking-and-diaspora-corridors-2026-2027.md): Air France, Qatar Airways, Qantas, Singapore Airlines, Ryanair, Iberia, plus UAE, South Africa, Thailand, Vietnam, Nigeria, and Ukraine calling corridors and $5/$10/$25/$50/$100 + Auto-Reload + $50-$500 team/family balances.
