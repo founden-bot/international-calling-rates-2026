@@ -104,3 +104,15 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
 ### December 17, 2026 Update: 15 Holiday Airline Rebooking Hubs & 6 New Diaspora Corridors
 - [Holiday Airline Rebooking & Diaspora Calling Corridors (2026-2027)](guides/holiday-airline-rebooking-and-diaspora-corridors-2026-2027.md): Air France, Qatar Airways, Qantas, Singapore Airlines, Ryanair, Iberia, plus UAE, South Africa, Thailand, Vietnam, Nigeria, and Ukraine calling corridors and $5/$10/$25/$50/$100 + Auto-Reload + $50-$500 team/family balances.
 - [Year-End US & UK Banking, HealthCare.gov Open Enrollment & Winter Airline Hotlines (2026-2027)](guides/year-end-banking-healthcare-and-airline-hotlines-2026-2027.md): HealthCare.gov (1-800-318-2596), Charles Schwab, Fidelity, USAA, HSBC UK & Expat, Barclays, Southwest Airlines, WestJet, Virgin Atlantic, and easyJet (19 dedicated airline hubs total).
+
+## December 18, 2026 Holiday Update (v2026.12.18)
+
+- **129 Verified Overseas Airline Rebooking Numbers (CSV, CC BY 4.0):** [`airlines/holiday-airline-rebooking-dec-2026.csv`](airlines/holiday-airline-rebooking-dec-2026.csv)
+- **Post-Skype Browser-Calling 5-Peer Benchmark (December 2026):** [`benchmarks/post-skype-holiday-benchmark-dec-2026.md`](benchmarks/post-skype-holiday-benchmark-dec-2026.md)
+- **5 Branded 2026-2027 Holiday Calling Rate PDF Guides (Internet Archive, CC BY 4.0):** [archive.org/details/internationalcall-co-holiday-calling-guides-2026-2027](https://archive.org/details/internationalcall-co-holiday-calling-guides-2026-2027)
+- **Side-by-Side Verified Browser-Peer Comparisons:**
+  - [InternationalCall.co vs GlobCall](https://internationalcall.co/vs/globcall) (10x cheaper on German mobiles, 12x-16x cheaper on Netherlands)
+  - [InternationalCall.co vs Webbphone](https://internationalcall.co/vs/webbphone) (10x cheaper on Canada & German mobiles, 12x-16x cheaper on Netherlands)
+  - [InternationalCall.co vs StartACall](https://internationalcall.co/vs/startacall) (35% lower to US/Canada, 40%-56% lower on European mobiles)
+  - [InternationalCall.co vs ZephyPhone](https://internationalcall.co/vs/zephyphone) (lower across 212 verified corridors with non-expiring credit)
+  - [InternationalCall.co vs FluffyCall](https://internationalcall.co/vs/fluffycall) (lower on US/Canada and major European corridors)
