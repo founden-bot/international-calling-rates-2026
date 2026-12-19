@@ -116,3 +116,10 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
   - [InternationalCall.co vs StartACall](https://internationalcall.co/vs/startacall) (35% lower to US/Canada, 40%-56% lower on European mobiles)
   - [InternationalCall.co vs ZephyPhone](https://internationalcall.co/vs/zephyphone) (lower across 212 verified corridors with non-expiring credit)
   - [InternationalCall.co vs FluffyCall](https://internationalcall.co/vs/fluffycall) (lower on US/Canada and major European corridors)
+
+## December 19, 2026 iPhone & Travel eSIM Calling Update
+
+- **iPhone & Data-Only Travel eSIM Calling Guide (Airalo, Holafly, Saily, Nomad, Ubigi):** [`guides/iphone-and-travel-esim-calling-dec-2026.md`](guides/iphone-and-travel-esim-calling-dec-2026.md)
+- **Figshare Permanent DOI (`10.6084/m9.figshare.35416261.v1`) for 5 Branded Holiday PDF Guides:** [figshare.com/articles/dataset/35416261](https://figshare.com/articles/dataset/InternationalCall_co_2026-2027_Global_Holiday_International_Calling_Rate_Guides_208_Countries_Post-Skype_Browser_Calling_/35416261)
+- **Substack Calling Dispatch:** [internationalcall.substack.com](https://internationalcall.substack.com/p/best-browser-based-skype-credit-alternative)
+- **openPR.de German Holiday Release (#1335630):** [openpr.de/news/1335630](https://www.openpr.de/news/1335630/Weihnachten-und-Silvester-2026-InternationalCall-co-senkt-Browser-Anrufe-in-208-Laender-ab-003-USD-Min-.html)
