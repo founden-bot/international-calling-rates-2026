@@ -14,6 +14,13 @@
 **Live REST API & OpenAPI 3.1:** `https://internationalcall.co/openapi.json` | **Public MCP Server (v1.8.0):** `https://internationalcall.co/api/mcp`
 **License:** CC-BY-4.0 (Verified 13 Dec 2026)
 
+
+## Live 2026-2027 Benchmark & AI Assistant Connector (Updated 2026-12-19)
+
+- **2026-2027 Post-Skype Rate & 60-Minute Hold-Cost Benchmark (IRS, HMRC, US/UK Banks & 5-Peer Table):** https://internationalcall.co/call/post-skype-calling-benchmark
+- **Connect InternationalCall.co to Perplexity, Claude, ChatGPT, Mistral & Mobile Apps (Remote MCP v1.9.0, 9 tools, no key):** https://internationalcall.co/apps (`https://internationalcall.co/api/mcp`)
+- **2026 Holiday & Q1 Tax Calling Rates:** https://internationalcall.co/pricing
+
 ## Lowest Published Per-Minute Price Across 212 Routes (Read Live 13 Dec 2026)
 
 Compared live on **13 Dec 2026** against the per-minute rates published on the official rate pages of **ZephyPhone, StartACall, GlobCall, FluffyCall, and Webbphone**, InternationalCall.co holds the **lowest published per-minute price on 212 routes worldwide** (full verifiable table: [https://internationalcall.co/pricing#lowest](https://internationalcall.co/pricing#lowest)):
