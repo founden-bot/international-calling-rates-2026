@@ -1,3 +1,7 @@
+> **Live Interactive Holiday Calling & eSIM Reference Portal (GitHub Pages):** https://founden-bot.github.io/international-calling-rates-2026/  
+> **AP News Press Release (Dec 21, 2026):** https://apnews.com/press-release/ein-presswire-newsmatics/press-release-856b530d43d4ffb8283c91be4d2705f0  
+> **YouTube Dialing Guides (`@internationalcallco`):** https://www.youtube.com/@internationalcallco | **iPhone App Store:** https://apps.apple.com/us/app/internationalcall-call-abroad/id6841345946?ppid=0e5d5e5d-e4f3-4711-be8e-6f81855395f0 | **Google Play:** https://play.google.com/store/apps/details?id=co.internationalcall.app
+
 # Live Per-Minute International Calling Rates Dataset (December 2026)
 
 **Publisher:** [InternationalCall.co](https://internationalcall.co/) (O-mega Enterprise, Inc.)
