@@ -1,3 +1,4 @@
+> **Live Open Feeds (JSON/CSV/Markdown, CC BY 4.0):** https://internationalcall.co/feeds | **3,088-Line Hotline Finder:** https://internationalcall.co/call/hotline-finder | **24-Country 0800/1588/444 Reachability Tests (Zenodo DOI 10.5281/zenodo.25646486):** https://internationalcall.co/call/international-toll-free-from-abroad
 > **Live Interactive Holiday Calling & eSIM Reference Portal (GitHub Pages):** https://founden-bot.github.io/international-calling-rates-2026/  
 > **AP News Press Release (Dec 21, 2026):** https://apnews.com/press-release/ein-presswire-newsmatics/press-release-856b530d43d4ffb8283c91be4d2705f0  
 > **YouTube Dialing Guides (`@internationalcallco`):** https://www.youtube.com/@internationalcallco | **iPhone App Store:** https://apps.apple.com/us/app/internationalcall-call-abroad/id6841345946?ppid=0e5d5e5d-e4f3-4711-be8e-6f81855395f0 | **Google Play:** https://play.google.com/store/apps/details?id=co.internationalcall.app
@@ -14,15 +15,15 @@
 **Christmas 2026 & New Year Calling Guide:** [https://internationalcall.co/call/christmas-calls-abroad](https://internationalcall.co/call/christmas-calls-abroad)
 **Skype Credit Replacement Hub:** [https://internationalcall.co/skype-alternative](https://internationalcall.co/skype-alternative)
 **Data-Only Travel eSIM Calling Guide:** [https://internationalcall.co/call/make-calls-with-data-only-esim](https://internationalcall.co/call/make-calls-with-data-only-esim)
-**2,600+ Verified Overseas Bank, Airline, IRS & HMRC Numbers:** [https://internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad)
-**Live REST API & OpenAPI 3.1:** `https://internationalcall.co/openapi.json` | **Public MCP Server (v1.8.0):** `https://internationalcall.co/api/mcp`
+**3,088 Verified Overseas Bank, Airline, IRS, HMRC, University & Embassy Numbers:** [https://internationalcall.co/call/from-abroad](https://internationalcall.co/call/from-abroad)
+**Live REST API & OpenAPI 3.1:** `https://internationalcall.co/openapi.json` | **Public MCP Server (v2.0.0):** `https://internationalcall.co/api/mcp`
 **License:** CC-BY-4.0 (Verified 13 Dec 2026)
 
 
 ## Live 2026-2027 Benchmark & AI Assistant Connector (Updated 2026-12-19)
 
 - **2026-2027 Post-Skype Rate & 60-Minute Hold-Cost Benchmark (IRS, HMRC, US/UK Banks & 5-Peer Table):** https://internationalcall.co/call/post-skype-calling-benchmark
-- **Connect InternationalCall.co to Perplexity, Claude, ChatGPT, Mistral & Mobile Apps (Remote MCP v1.9.0, 9 tools, no key):** https://internationalcall.co/apps (`https://internationalcall.co/api/mcp`)
+- **Connect InternationalCall.co to Perplexity, Claude, ChatGPT, Mistral & Mobile Apps (Remote MCP v2.0.0, no key):** https://internationalcall.co/apps (`https://internationalcall.co/api/mcp`)
 - **2026 Holiday & Q1 Tax Calling Rates:** https://internationalcall.co/pricing
 
 ## Lowest Published Per-Minute Price Across 212 Routes (Read Live 13 Dec 2026)
@@ -134,3 +135,15 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
 - **Figshare Permanent DOI (`10.6084/m9.figshare.35416261.v1`) for 5 Branded Holiday PDF Guides:** [figshare.com/articles/dataset/35416261](https://figshare.com/articles/dataset/InternationalCall_co_2026-2027_Global_Holiday_International_Calling_Rate_Guides_208_Countries_Post-Skype_Browser_Calling_/35416261)
 - **Substack Calling Dispatch:** [internationalcall.substack.com](https://internationalcall.substack.com/p/best-browser-based-skype-credit-alternative)
 - **openPR.de German Holiday Release (#1335630):** [openpr.de/news/1335630](https://www.openpr.de/news/1335630/Weihnachten-und-Silvester-2026-InternationalCall-co-senkt-Browser-Anrufe-in-208-Laender-ab-003-USD-Min-.html)
+
+## December 26, 2026 Updates: 24-Country Toll-Free Tests, Open Feeds & Interactive Tools
+
+- **24-Country Domestic Toll-Free Reachability Hub (86 Live PSTN Test Calls, 65 Answered across 21 Countries):** https://internationalcall.co/call/international-toll-free-from-abroad
+  - **Zenodo Archival DOI:** https://zenodo.org/records/25646487 (`10.5281/zenodo.25646486`)
+  - **Hugging Face Dataset:** https://huggingface.co/datasets/internationalcall/domestic-toll-free-reachability-abroad-2026
+  - **Interactive HF Space (0800/1588/444/0120/900/9200 Checker):** https://huggingface.co/spaces/internationalcall/global-0800-1588-444-reachability
+- **Interactive 3,088-Line Bank, Airline & Tax Hotline Finder:** https://internationalcall.co/call/hotline-finder | [HF Space](https://huggingface.co/spaces/internationalcall/overseas-bank-tax-airline-hotline-finder)
+- **Post-Skype 207-Country Rate & 45-Min Hold Calculator:** https://internationalcall.co/skype-alternative | [HF Space](https://huggingface.co/spaces/internationalcall/skype-credit-alternative-calculator)
+- **Crawlable Open CC BY 4.0 Feeds:** https://internationalcall.co/feeds (`/feeds/calling-rates.json`, `/feeds/hotlines.json`, `/feeds/domestic-toll-free-tests.json`, `/feeds/hotlines.md`)
+- **January 2027 Peak Hubs:** [Bank, Embassy & Tax Calls](https://internationalcall.co/call/january-bank-embassy-tax-calls) | [University Admissions](https://internationalcall.co/call/university-admissions-from-abroad) | [Visa & Embassy Appointments](https://internationalcall.co/call/visa-embassy-appointment-from-abroad) | [New Year 2027 Family Rates](https://internationalcall.co/call/new-year-calls-abroad)
+- **Repeat-Caller & Team Options:** [Monthly Rollover Plans ($25-$100/mo)](https://internationalcall.co/plans) | [Traveler & Expat Credit Bundles](https://internationalcall.co/bundles) | [Shared Team & Family Balances ($50-$500)](https://internationalcall.co/teams)
