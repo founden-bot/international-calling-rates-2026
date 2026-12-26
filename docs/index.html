@@ -3,31 +3,30 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2026-2027 Post-Skype International Calling Rates, Data-Only eSIM &amp; Holiday Airline/Bank Hotlines</title>
-  <meta name="description" content="Open CC BY 4.0 dataset and live calling reference for travelers and expats: call airlines, banks, US 1-800 numbers, and family landlines over Wi-Fi or a data-only travel eSIM from $0.03/min without Skype or carrier roaming." />
+  <title>2026-2027 Post-Skype International Calling Rates, 0800/1-800 Reachability &amp; 3,088 Overseas Hotlines</title>
+  <meta name="description" content="Open CC BY 4.0 dataset and live calling reference for travelers and expats: call airlines, banks, tax offices, US 1-800, UK/DE 0800, KR 1588, TR 444, and family landlines over Wi-Fi or a data-only travel eSIM from $0.03/min without Skype or carrier roaming." />
   <link rel="canonical" href="https://founden-bot.github.io/international-calling-rates-2026/" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Dataset",
-    "name": "2026-2027 Post-Skype International Calling Rates, Data-Only eSIM & Overseas Airline/Bank Directory",
-    "description": "Open benchmark comparing browser and mobile app international calling rates against carrier roaming passes ($12/day AT&T and Verizon, $15/hr T-Mobile) and 5 published browser-calling peers across 210 lowest-published routes and 2,699 verified overseas numbers in 170 countries.",
+    "name": "2026-2027 Post-Skype International Calling Rates, 24-Country Domestic Toll-Free Reachability & 3,088 Overseas Bank/Airline/Tax Hotlines",
+    "description": "Open benchmark comparing browser and mobile app international calling rates against carrier roaming passes ($12/day AT&T and Verizon, $15/hr T-Mobile) and 5 published browser-calling peers across 207 countries, 3,088 verified overseas numbers, and 86 live carrier test calls to domestic 0800/1588/444/900/0120/9200 lines across 24 countries.",
     "url": "https://founden-bot.github.io/international-calling-rates-2026/",
     "sameAs": [
       "https://internationalcall.co/call/post-skype-calling-benchmark",
+      "https://internationalcall.co/call/international-toll-free-from-abroad",
+      "https://internationalcall.co/call/hotline-finder",
+      "https://internationalcall.co/feeds",
+      "https://zenodo.org/records/25646487",
       "https://zenodo.org/records/25416933",
+      "https://huggingface.co/datasets/internationalcall/domestic-toll-free-reachability-abroad-2026",
       "https://huggingface.co/datasets/internationalcall/holiday-calling-corridors-2026",
-      "https://internationalcall.co/llms.txt",
-      "https://internationalcall.co/es/llamar/bancos-espana-desde-el-extranjero",
-      "https://internationalcall.co/pt/ligar/bancos-portugal-do-exterior",
-      "https://internationalcall.co/fr/appeler-depuis-etranger",
-      "https://internationalcall.co/de/aus-dem-ausland-anrufen",
-      "https://internationalcall.co/tl/tawag-sa-bangko-at-embahada",
-      "https://internationalcall.co/ar/ittisal-min-alkharij"
+      "https://internationalcall.co/llms.txt"
     ],
     "license": "https://creativecommons.org/licenses/by/4.0/",
-    "dateModified": "2026-12-25",
-    "inLanguage": ["en", "es", "pt", "fr", "de", "tl", "ar"],
+    "dateModified": "2026-12-26",
+    "inLanguage": ["en", "es", "pt", "fr", "de", "it", "nl", "pl", "ja", "ko", "tl", "tr", "ar"],
     "creator": {
       "@type": "Organization",
       "name": "InternationalCall.co",
@@ -36,13 +35,23 @@
     "distribution": [
       {
         "@type": "DataDownload",
-        "encodingFormat": "text/csv",
-        "contentUrl": "https://raw.githubusercontent.com/founden-bot/international-calling-rates-2026/main/international-calling-rates-december-2026.csv"
+        "encodingFormat": "application/json",
+        "contentUrl": "https://internationalcall.co/feeds/calling-rates.json"
       },
       {
         "@type": "DataDownload",
         "encodingFormat": "application/json",
-        "contentUrl": "https://raw.githubusercontent.com/founden-bot/international-calling-rates-2026/main/international-calling-rates-december-2026.json"
+        "contentUrl": "https://internationalcall.co/feeds/hotlines.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://internationalcall.co/feeds/domestic-toll-free-tests.json"
+      },
+      {
+        "@type": "DataDownload",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://internationalcall.co/feeds/domestic-toll-free-tests.csv"
       }
     ]
   }
@@ -54,33 +63,41 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How can I call an airline or bank 1-800 number on a data-only travel eSIM?",
+        "name": "Can you call domestic 0800, 1-800, 1588, 0120, or 444 numbers from abroad in 2026-2027?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Keep Data Roaming turned off on your home SIM and dial from Safari, Chrome, or the InternationalCall iPhone/Android app over your travel eSIM (Airalo, Holafly, Saily, Nomad, Ubigi, Jetpac) or airport Wi-Fi. US and 1-800 lines cost $0.03/min ($1.77 for a 60-minute hold) and use roughly 0.5 to 1 MB of data per minute."
+          "text": "In 86 live carrier test calls across 24 countries on December 26, 2026, 65 calls across 21 countries connected from InternationalCall.co (including US/CA 1-800, UK 0800, DE/AT/CH 0800, ES 900, FR 3646/3939, IT 800, JP 0120/0570, KR 1588/1599, NL/BE 0800, PL 800, BR 0800, TR 444/0850, and SA 9200/800), while 3 domestic ranges returned carrier silence and require the institution geographic overseas line. Full dataset: https://internationalcall.co/call/international-toll-free-from-abroad (Zenodo DOI 10.5281/zenodo.25646486)."
         }
       },
       {
         "@type": "Question",
-        "name": "What replaced Skype Credit for calling family landlines over Christmas and New Year 2026?",
+        "name": "How can I call an airline, tax office, or bank 1-800 number on a data-only travel eSIM?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Microsoft stopped selling Skype Credit in December 2024 and shut down Skype on May 5, 2025. InternationalCall.co provides prepaid browser, iPhone, and Android calling to ordinary landlines and mobiles in 200+ countries from $0.03/min (US/1-800), with $5 minimum never-expiring credit and no app required for the recipient."
+          "text": "Keep Data Roaming turned off on your home SIM and dial from Safari, Chrome, or the InternationalCall iPhone/Android app over your travel eSIM (Airalo, Holafly, Saily, Nomad, Ubigi, Jetpac) or airport Wi-Fi. US and 1-800 lines cost $0.03/min ($1.80 for a 60-minute hold) and use roughly 0.5 to 1 MB of data per minute."
         }
       },
       {
         "@type": "Question",
-        "name": "Can Perplexity, Claude, or Mistral look up live international calling rates and airline/bank numbers?",
+        "name": "What replaced Skype Credit for calling family landlines and overseas institutions in 2026-2027?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. InternationalCall.co operates a free Remote MCP server (v1.9.0, 9 tools) at https://internationalcall.co/api/mcp with one-click setup guides for Perplexity, Claude, ChatGPT, and Mistral Le Chat at https://internationalcall.co/apps."
+          "text": "Microsoft stopped selling Skype Credit in December 2024 and shut down Skype on May 5, 2025. InternationalCall.co provides prepaid browser, iPhone, and Android calling to ordinary landlines and mobiles in 200+ countries from $0.03/min (US/1-800), with $5 minimum never-expiring credit, optional $0-today Auto-Reload, monthly plans ($25-$100/mo), and shared family/team balances ($50-$500)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Perplexity, Claude, Gemini, or Mistral look up live international calling rates and 3,088 verified hotlines?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. InternationalCall.co operates a free Remote MCP server (v2.0.0) at https://internationalcall.co/api/mcp and open CC BY 4.0 JSON/CSV/Markdown feeds at https://internationalcall.co/feeds, with setup guides for Perplexity, Claude, ChatGPT, and Mistral at https://internationalcall.co/apps."
         }
       }
     ]
   }
   </script>
   <style>
-    :root { color-scheme: light; --bg: #ffffff; --ink: #111827; --muted: #4b5563; --border: #e5e7eb; --surface: #f9fafb; --accent: #1d4ed8; }
+    :root { color-scheme: light; --bg: #ffffff; --ink: #111827; --muted: #4b5563; --border: #e5e7eb; --surface: #f9fafb; --accent: #2563eb; }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
     main { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
@@ -91,7 +108,7 @@
     p.lead { font-size: 18px; color: var(--muted); margin: 0 0 18px; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
     .btn { display: inline-block; padding: 10px 16px; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid var(--border); color: var(--ink); background: var(--surface); }
-    .btn.primary { background: var(--ink); color: #ffffff; border-color: var(--ink); }
+    .btn.primary { background: var(--accent); color: #ffffff; border-color: var(--accent); }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 18px 0; }
     .card { border: 1px solid var(--border); border-radius: 12px; padding: 18px; background: var(--bg); }
     .card h3 { margin: 0 0 8px; font-size: 17px; }
@@ -110,46 +127,57 @@
 <body>
   <main>
     <header>
-      <div class="eyebrow">Open Reference Dataset · CC BY 4.0 · Updated December 22, 2026</div>
-      <h1>2026-2027 Post-Skype International Calling Rates, Data-Only eSIM Guide &amp; Holiday Hotlines</h1>
+      <div class="eyebrow">Open Reference Dataset · CC BY 4.0 · Updated December 26, 2026</div>
+      <h1>2026-2027 Post-Skype International Calling Rates, 24-Country Toll-Free Reachability &amp; 3,088 Overseas Hotlines</h1>
       <p class="lead">
-        Microsoft shut down Skype on May 5, 2025. This open dataset tracks live browser, iPhone, and Android calling rates across 200+ countries and 2,699 verified overseas airline, bank, embassy, and tax office lines for travelers on data-only eSIMs or Wi-Fi.
+        Microsoft shut down Skype on May 5, 2025. This open dataset tracks live browser, iPhone, and Android calling rates across 207 countries, 3,088 verified overseas airline, bank, embassy, university, and tax office lines, and 86 live carrier test calls to domestic 0800/1-800/1588/444/0120/900/9200 ranges across 24 countries.
       </p>
       <div class="actions">
-        <a class="btn primary" href="https://internationalcall.co/call/make-calls-with-data-only-esim?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Call Over a Data-Only eSIM</a>
-        <a class="btn" href="https://internationalcall.co/call/flight-cancelled-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Airline Rebooking Lines</a>
-        <a class="btn" href="https://internationalcall.co/call/bank-from-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Bank Fraud &amp; Overseas Lines</a>
+        <a class="btn primary" href="https://internationalcall.co/call/hotline-finder?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">Search 3,088 Overseas Hotlines</a>
+        <a class="btn" href="https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">24-Country 0800/1-800 Reachability</a>
+        <a class="btn" href="https://internationalcall.co/call/january-bank-embassy-tax-calls?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">January Tax, Bank &amp; Embassy Hub</a>
+        <a class="btn" href="https://internationalcall.co/call/new-year-calls-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">New Year 2027 Family Rates</a>
         <a class="btn" href="https://apps.apple.com/us/app/internationalcall-call-abroad/id6841345946?ppid=0e5d5e5d-e4f3-4711-be8e-6f81855395f0">iPhone App Store</a>
         <a class="btn" href="https://play.google.com/store/apps/details?id=co.internationalcall.app">Google Play</a>
       </div>
     </header>
 
-    <h2>Urgent Holiday Calling Scenarios (Dec 22 to Jan 2)</h2>
+    <h2>Urgent New Year &amp; January 2027 Calling Hubs</h2>
     <div class="grid">
       <div class="card">
-        <h3>Flight Cancelled or Delayed Abroad</h3>
-        <p>Call Delta, United, American, British Airways, Air Canada, KLM, Lufthansa, Emirates, or any airline 1-800 and overseas desk over airport Wi-Fi or a travel eSIM from $0.03/min (US/1-800).</p>
-        <a href="https://internationalcall.co/call/flight-cancelled-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Open airline rebooking dialer &rarr;</a>
+        <h3>Interactive 3,088-Line Hotline Finder</h3>
+        <p>Search verified overseas numbers for banks, tax offices (IRS, HMRC, CRA, ATO), airlines, embassies, and pensions with live $/min rates and 45-minute hold cost vs roaming.</p>
+        <a href="https://internationalcall.co/call/hotline-finder?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">Open Hotline Finder &rarr;</a>
       </div>
       <div class="card">
-        <h3>Data-Only Travel eSIM Voice Calls</h3>
-        <p>Using Airalo, Holafly, Saily, Nomad, Ubigi, or Jetpac? Keep home-SIM Data Roaming off and dial any regular landline, hotel, bank, or 1-800 line in Safari or Chrome (~0.5 to 1 MB/min).</p>
-        <a href="https://internationalcall.co/call/make-calls-with-data-only-esim?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Read data-only eSIM guide &rarr;</a>
+        <h3>24-Country 0800, 1588, 444 &amp; 1-800 Tests</h3>
+        <p>86 live PSTN carrier test calls (Dec 26, 2026): 65 answered across 21 countries (DE/AT/CH 0800, ES 900, FR 3646, IT 800, JP 0120, KR 1588, TR 444, SA 9200, UK 0800, US 1-800).</p>
+        <a href="https://internationalcall.co/call/international-toll-free-from-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">View 24-country matrix &rarr;</a>
       </div>
       <div class="card">
-        <h3>Bank Card Declined or Blocked Abroad</h3>
-        <p>Reach Chase, Bank of America, Amex, USAA, Barclays, HSBC, RBC, CommBank, and 200+ overseas bank desks without paying $12/day carrier roaming while waiting on hold.</p>
-        <a href="https://internationalcall.co/call/bank-from-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Browse verified bank numbers &rarr;</a>
+        <h3>January Tax, Bank, Admissions &amp; Visa Calls</h3>
+        <p>Direct overseas numbers and reopening schedules for HMRC Jan 31 Self Assessment, IRS, US/UK university admissions, ETS/WES, USCIS/SEVP, and UKVI.</p>
+        <a href="https://internationalcall.co/call/january-bank-embassy-tax-calls?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">Open January calling hub &rarr;</a>
       </div>
       <div class="card">
-        <h3>Christmas &amp; New Year Family Landlines</h3>
-        <p>Ring relatives' regular landlines and mobiles in 200+ countries from $0.03/min (US) with prepaid $5 credit that never expires. Family members answer on their normal phone with no app needed.</p>
-        <a href="https://internationalcall.co/call/christmas-calls-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">Check holiday rates &amp; call times &rarr;</a>
+        <h3>New Year 2027 Family &amp; Group Calls</h3>
+        <p>Call parents and grandparents on regular landlines or mobiles in 207 countries from $0.03/min (US) or join up to 5 phones on one group call with zero app required for recipients.</p>
+        <a href="https://internationalcall.co/call/new-year-calls-abroad?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">Check New Year 2027 rates &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Data-Only Travel eSIM &amp; Flight Rebooking</h3>
+        <p>Using Airalo, Holafly, Saily, Nomad, or Ubigi? Dial any airline, hotel, or card-fraud desk in Safari or Chrome (~1 MB/min) with home-SIM roaming switched off.</p>
+        <a href="https://internationalcall.co/call/make-calls-with-data-only-esim?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">Read data-only eSIM guide &rarr;</a>
+      </div>
+      <div class="card">
+        <h3>Repeat Callers, Monthly Plans &amp; Teams</h3>
+        <p>One-time credit from $5 (never expires), $0-today Auto-Reload before calls under $3, monthly rollover plans ($25-$100/mo), and shared family/team balances ($50-$500).</p>
+        <a href="https://internationalcall.co/plans?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">View plans &amp; team packs &rarr;</a>
       </div>
     </div>
 
     <h2>60-Minute Hold Cost Benchmark (Verified December 2026)</h2>
-    <p>Airline rebooking queues during winter weather and January tax calls routinely take 45 to 60 minutes. Comparison of InternationalCall.co live browser/app rates ($0 connection fee, prepaid from $5) against standard US carrier roaming passes:</p>
+    <p>Airline rebooking queues and January tax/bank calls routinely run 45 to 60 minutes. Comparison of InternationalCall.co live browser/app rates ($0 connection fee, prepaid from $5) against standard US carrier roaming passes:</p>
     <table>
       <thead>
         <tr>
@@ -163,13 +191,13 @@
         <tr>
           <td>US Airline 1-800 or Bank Desk (Delta, United, American, Chase, USAA)</td>
           <td>$0.03/min</td>
-          <td>$1.77</td>
+          <td>$1.80</td>
           <td>$12.00/day (AT&amp;T / Verizon) or $15.00/hr (T-Mobile)</td>
         </tr>
         <tr>
           <td>IRS International Taxpayer Service (+1 267-941-1000)</td>
           <td>$0.03/min</td>
-          <td>$1.77</td>
+          <td>$1.80</td>
           <td>$12.00/day (AT&amp;T / Verizon)</td>
         </tr>
         <tr>
@@ -179,7 +207,7 @@
           <td>Avoids blocked 0300/0800 domestic lines &amp; roaming</td>
         </tr>
         <tr>
-          <td>Germany Landline / Mobile (+49)</td>
+          <td>Germany Landline / 0800 / Mobile (+49)</td>
           <td>$0.05/min landline · $0.08/min mobile</td>
           <td>$3.00 landline</td>
           <td>Lowest published rate among 5 browser-calling peers</td>
@@ -188,47 +216,39 @@
           <td>France / Netherlands / Spain Mobile</td>
           <td>$0.07 / $0.05 / $0.09 per min</td>
           <td>$3.00 to $5.40</td>
-          <td>Lowest published rate across 210 compared routes</td>
+          <td>Lowest published rate across 212 compared routes</td>
         </tr>
       </tbody>
     </table>
-    <p>Full live methodology and 5-peer comparison (against ZephyPhone, StartACall, GlobCall, FluffyCall, and Webbphone): <a href="https://internationalcall.co/call/post-skype-calling-benchmark?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">internationalcall.co/call/post-skype-calling-benchmark</a>.</p>
+    <p>Full live methodology and 5-peer comparison: <a href="https://internationalcall.co/call/post-skype-calling-benchmark?utm_source=github-pages&utm_medium=dataset&utm_campaign=january-2027">internationalcall.co/call/post-skype-calling-benchmark</a>.</p>
 
-    <h2>AI Assistant Connector (Perplexity, Claude, Mistral &amp; ChatGPT)</h2>
-    <p>InternationalCall.co exposes live per-minute pricing, roaming comparisons, and 2,699 verified overseas bank/airline/government lines over a free Remote MCP server (v1.9.0, 9 tools):</p>
+    <h2>13 Native-Language Domestic Toll-Free &amp; Expat Calling Guides</h2>
+    <p>Verified native-language dialers, bank/consulate directories, and live-tested domestic toll-free and short-code guides (available from any country outside the US; prepaid credit from $5 never expires):</p>
     <ul class="links">
-      <li><strong>Remote MCP Endpoint:</strong> <code>https://internationalcall.co/api/mcp</code></li>
-      <li><strong>Setup Guides (Perplexity, Claude, ChatGPT, Mistral Le Chat, Cursor, VS Code):</strong> <a href="https://internationalcall.co/apps?utm_source=github-pages&utm_medium=dataset&utm_campaign=holiday-2026">internationalcall.co/apps</a></li>
-      <li><strong>Shareable Holiday Family Call Planners:</strong> <a href="https://internationalcall.co/call/family-call-time">English</a> · <a href="https://internationalcall.co/es/llamada-familiar">Español</a> · <a href="https://internationalcall.co/pt/ligacao-em-familia">Português</a> · <a href="https://internationalcall.co/tl/tawag-sa-pamilya">Tagalog</a></li>
+      <li lang="de"><strong>Deutsch (DE/AT/CH):</strong> <a href="https://internationalcall.co/de">Start (/de)</a> · <a href="https://internationalcall.co/de/0800-nummer-aus-dem-ausland">0800 aus dem Ausland (DE/AT/CH)</a> · <a href="https://internationalcall.co/de/aus-dem-ausland-anrufen">Banken, Behörden &amp; 116 116</a></li>
+      <li lang="es"><strong>Español (ES &amp; LATAM):</strong> <a href="https://internationalcall.co/es">Inicio (/es)</a> · <a href="https://internationalcall.co/es/llamar/900-desde-el-extranjero">900 España</a> · <a href="https://internationalcall.co/es/llamar/800-0800-desde-el-extranjero">800/0800 MX/AR/CL/PE/CO</a> · <a href="https://internationalcall.co/es/llamar/uscis-irs-desde-el-extranjero">USCIS, IRS y Seguro Social</a></li>
+      <li lang="fr"><strong>Français:</strong> <a href="https://internationalcall.co/fr">Accueil (/fr)</a> · <a href="https://internationalcall.co/fr/3646-3939-3960-depuis-etranger">3646, 3939 &amp; 3960 depuis l&apos;étranger</a> · <a href="https://internationalcall.co/fr/appeler-depuis-etranger">Banques, Ameli &amp; CNAV</a></li>
+      <li lang="pt"><strong>Português:</strong> <a href="https://internationalcall.co/pt">Início (/pt)</a> · <a href="https://internationalcall.co/pt/ligar/0800-brasil-do-exterior">0800 Brasil do exterior</a> · <a href="https://internationalcall.co/pt/ligar/bancos-portugal-do-exterior">Bancos, Finanças e AIMA (+351)</a></li>
+      <li lang="it"><strong>Italiano:</strong> <a href="https://internationalcall.co/it/chiamare-800-dall-estero">Numeri verdi 800 &amp; 803 dall&apos;estero</a></li>
+      <li lang="nl"><strong>Nederlands (NL/BE):</strong> <a href="https://internationalcall.co/nl/0800-bellen-uit-het-buitenland">0800 &amp; 0900 bellen uit het buitenland</a></li>
+      <li lang="pl"><strong>Polski:</strong> <a href="https://internationalcall.co/pl/polskie-800-z-zagranicy">Polskie numery 800 i 801 z zagranicy</a></li>
+      <li lang="ja"><strong>日本語:</strong> <a href="https://internationalcall.co/ja/kaigai-kara-0120-0570">海外から0120・0570へ発信</a></li>
+      <li lang="ko"><strong>한국어:</strong> <a href="https://internationalcall.co/ko/haeoe-1588-1599">해외에서 1588·1599 전화</a></li>
+      <li lang="tl"><strong>Tagalog (OFW):</strong> <a href="https://internationalcall.co/tl">Simula (/tl)</a> · <a href="https://internationalcall.co/tl/tawag-1800-mula-sa-abroad">PH 1-800-10 &amp; US 1-800</a> · <a href="https://internationalcall.co/tl/tawag-sa-bangko-at-embahada">Bangko, SSS &amp; Pag-IBIG</a></li>
+      <li lang="tr"><strong>Türkçe:</strong> <a href="https://internationalcall.co/tr/yurtdisindan-444-0850-arama">Yurtdışından 444 &amp; 0850 arama</a> · <a href="https://internationalcall.co/tr/telefon-gorusmesi-cevirmeni">Canlı çağrı çevirmeni</a></li>
+      <li lang="ar" dir="rtl"><strong>العربية:</strong> <a href="https://internationalcall.co/ar">الرئيسية (/ar)</a> · <a href="https://internationalcall.co/ar/ittisal-9200-min-alkharij">الاتصال بـ 9200 و800 من الخارج</a> · <a href="https://internationalcall.co/ar/ittisal-min-alkharij">البنوك والسفارات والضمان الاجتماعي</a></li>
     </ul>
 
-    
-    <h2>Native-Language Corridors &amp; Bank / Consulate Hubs (ES, PT, FR, DE, TL, AR)</h2>
-    <p>Dedicated native-language rate and corridor pages plus verified bank, tax, social-security, and consular numbers for expats, international students, and immigrant families (available from any country outside the US; prepaid credit from $5 never expires).</p>
+    <h2>AI Assistant Connector, Crawlable CC BY 4.0 Feeds &amp; Interactive Tools</h2>
+    <p>InternationalCall.co exposes live per-minute pricing, 24-country toll-free reachability verdicts, and 3,088 verified overseas hotlines via Remote MCP (v2.0.0) and open CORS-enabled feeds:</p>
     <ul class="links">
-      <li lang="es"><strong>Español (26 corridors):</strong> <a href="https://internationalcall.co/es">Inicio (/es)</a> · <a href="https://internationalcall.co/es/llamar/uscis-irs-desde-el-extranjero">USCIS, IRS y Seguro Social</a> · <a href="https://internationalcall.co/es/llamar/bancos-espana-desde-el-extranjero">Bancos de España y consulados (+34)</a> · <a href="https://internationalcall.co/es/llamar/mexico">México (+52)</a> · <a href="https://internationalcall.co/es/llamar/estados-unidos">Estados Unidos (+1)</a></li>
-      <li lang="pt"><strong>Português (15 corridors):</strong> <a href="https://internationalcall.co/pt">Início (/pt)</a> · <a href="https://internationalcall.co/pt/ligar/bancos-brasil-do-exterior">Bancos no Brasil (+55)</a> · <a href="https://internationalcall.co/pt/ligar/bancos-portugal-do-exterior">Bancos, Finanças e AIMA em Portugal (+351)</a> · <a href="https://internationalcall.co/pt/ligar/estados-unidos">Estados Unidos (+1)</a></li>
-      <li lang="fr"><strong>Français (14 corridors):</strong> <a href="https://internationalcall.co/fr">Accueil (/fr)</a> · <a href="https://internationalcall.co/fr/appeler-depuis-etranger">Banques, Ameli &amp; CNAV (+33)</a> · <a href="https://internationalcall.co/fr/appeler/etats-unis">États-Unis (+1)</a> · <a href="https://internationalcall.co/fr/appeler/france">France (+33)</a> · <a href="https://internationalcall.co/fr/appeler/canada">Canada (+1)</a></li>
-      <li lang="de"><strong>Deutsch (14 corridors):</strong> <a href="https://internationalcall.co/de">Start (/de)</a> · <a href="https://internationalcall.co/de/aus-dem-ausland-anrufen">Deutsche Banken, Behörden &amp; 116 116 (+49)</a> · <a href="https://internationalcall.co/de/anrufen/usa">USA (+1)</a> · <a href="https://internationalcall.co/de/anrufen/deutschland">Deutschland (+49)</a> · <a href="https://internationalcall.co/de/anrufen/schweiz">Schweiz (+41)</a></li>
-      <li lang="tl"><strong>Tagalog (12 OFW corridors):</strong> <a href="https://internationalcall.co/tl">Simula (/tl)</a> · <a href="https://internationalcall.co/tl/tawag-sa-bangko-at-embahada">Bangko, SSS, Pag-IBIG &amp; PhilHealth (+63)</a> · <a href="https://internationalcall.co/tl/tumawag/pilipinas">Pilipinas (+63)</a> · <a href="https://internationalcall.co/tl/tumawag/estados-unidos">Estados Unidos (+1)</a></li>
-      <li lang="ar" dir="rtl"><strong>العربية (14 وجهة):</strong> <a href="https://internationalcall.co/ar">الرئيسية (/ar)</a> · <a href="https://internationalcall.co/ar/ittisal-min-alkharij">البنوك والسفارات والضمان الاجتماعي من الخارج</a> · <a href="https://internationalcall.co/ar/ittisal/misr">مصر (+20)</a> · <a href="https://internationalcall.co/ar/ittisal/saudi-arabia">السعودية (+966)</a> · <a href="https://internationalcall.co/ar/ittisal/uae">الإمارات (+971)</a> · <a href="https://internationalcall.co/ar/ittisal/united-states">الولايات المتحدة (+1)</a></li>
-    </ul>
-
-    <h2>Open Data Downloads, Press &amp; Video Guides</h2>
-    <ul class="links">
-      <li><strong>Live CSV Rates (December 2026):</strong> <a href="https://raw.githubusercontent.com/founden-bot/international-calling-rates-2026/main/international-calling-rates-december-2026.csv">international-calling-rates-december-2026.csv</a></li>
-      <li><strong>Christmas &amp; New Year Diaspora Corridors CSV:</strong> <a href="https://raw.githubusercontent.com/founden-bot/international-calling-rates-2026/main/christmas-new-year-diaspora-corridors-2026.csv">christmas-new-year-diaspora-corridors-2026.csv</a></li>
+      <li><strong>Remote MCP Endpoint (Perplexity, Claude, ChatGPT, Mistral, Cursor, VS Code):</strong> <code>https://internationalcall.co/api/mcp</code> (<a href="https://internationalcall.co/apps">Setup guides</a>)</li>
+      <li><strong>Open CC BY 4.0 JSON / CSV / Markdown Feeds:</strong> <a href="https://internationalcall.co/feeds">Feeds index</a> · <a href="https://internationalcall.co/feeds/calling-rates.json">calling-rates.json</a> · <a href="https://internationalcall.co/feeds/hotlines.json">hotlines.json</a> · <a href="https://internationalcall.co/feeds/domestic-toll-free-tests.json">domestic-toll-free-tests.json</a> · <a href="https://internationalcall.co/feeds/hotlines.md">hotlines.md</a></li>
+      <li><strong>LLM Discovery Files:</strong> <a href="https://internationalcall.co/llms.txt">llms.txt</a> · <a href="https://internationalcall.co/llms-full.txt">llms-full.txt</a> · <a href="https://internationalcall.co/openapi.json">openapi.json</a></li>
+      <li><strong>Interactive Hugging Face Spaces (Live Hydrated):</strong> <a href="https://huggingface.co/spaces/internationalcall/global-0800-1588-444-reachability">24-Country 0800/1588/444 Checker</a> · <a href="https://huggingface.co/spaces/internationalcall/skype-credit-alternative-calculator">Post-Skype 207-Country Calculator</a> · <a href="https://huggingface.co/spaces/internationalcall/overseas-bank-tax-airline-hotline-finder">3,088-Line Overseas Hotline Finder</a></li>
+      <li><strong>Zenodo Archival DOIs:</strong> <a href="https://zenodo.org/records/25646487">10.5281/zenodo.25646487 (24-Country Toll-Free Tests)</a> · <a href="https://zenodo.org/records/25416933">10.5281/zenodo.25416933 (Holiday Corridors)</a></li>
+      <li><strong>Hugging Face Datasets:</strong> <a href="https://huggingface.co/datasets/internationalcall/domestic-toll-free-reachability-abroad-2026">domestic-toll-free-reachability-abroad-2026</a> · <a href="https://huggingface.co/datasets/internationalcall/holiday-calling-corridors-2026">holiday-calling-corridors-2026</a></li>
       <li><strong>AP News Press Release (Dec 21, 2026):</strong> <a href="https://apnews.com/press-release/ein-presswire-newsmatics/press-release-856b530d43d4ffb8283c91be4d2705f0">InternationalCall.co Expands Post-Skype Holiday Calling Across Browser, iPhone App Store and Travel eSIMs</a></li>
-      <li><strong>Zenodo Archival DOI:</strong> <a href="https://zenodo.org/records/25416933">10.5281/zenodo.25416933</a></li>
-      <li><strong>HuggingFace Dataset:</strong> <a href="https://huggingface.co/datasets/internationalcall/holiday-calling-corridors-2026",
-      "https://internationalcall.co/llms.txt",
-      "https://internationalcall.co/es/llamar/bancos-espana-desde-el-extranjero",
-      "https://internationalcall.co/pt/ligar/bancos-portugal-do-exterior",
-      "https://internationalcall.co/fr/appeler-depuis-etranger",
-      "https://internationalcall.co/de/aus-dem-ausland-anrufen",
-      "https://internationalcall.co/tl/tawag-sa-bangko-at-embahada",
-      "https://internationalcall.co/ar/ittisal-min-alkharij">internationalcall/holiday-calling-corridors-2026</a></li>
-      <li><strong>YouTube Dialing Video Guides:</strong> <a href="https://www.youtube.com/@internationalcallco">youtube.com/@internationalcallco</a> (<a href="https://www.youtube.com/watch?v=yFMIXuZ4v4M">Mexico +52</a> · <a href="https://www.youtube.com/watch?v=3C3SZkDZx2U">Philippines +63</a> · <a href="https://www.youtube.com/watch?v=oxEAUMYqias">India +91</a>)</li>
       <li><strong>GitHub Repository:</strong> <a href="https://github.com/founden-bot/international-calling-rates-2026">founden-bot/international-calling-rates-2026</a></li>
     </ul>
 
