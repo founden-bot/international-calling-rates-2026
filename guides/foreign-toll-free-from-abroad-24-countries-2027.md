@@ -41,4 +41,4 @@ Out of 28 tested domestic freephone and shared-cost prefixes in 24 countries, **
 | PE | Peru | 0800 | silent | 0/4 | $0.2771/min | $12.47 | https://internationalcall.co/es/llamar/800-0800-desde-el-extranjero |
 
 US & Canadian 1-800/888/877/866/855/844/833 lines connect via US trunk from any country outside the US at $0.0295/min ($1.33 per 45-minute hold).
-Prepaid calling credit starts at $5 (never expires, no subscription): https://internationalcall.co/pricing | Traveler bundles ($25-$100): https://internationalcall.co/bundles | Monthly plans ($25-$100/mo): https://internationalcall.co/plans
+Prepaid calling credit starts at $5 (valid for 12 months, no subscription): https://internationalcall.co/pricing | Traveler bundles ($25-$100): https://internationalcall.co/bundles | Monthly plans ($25-$100/mo): https://internationalcall.co/plans

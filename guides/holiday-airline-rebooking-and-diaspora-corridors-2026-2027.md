@@ -39,7 +39,7 @@ Bidirectional origin-to-destination dialing guides with live rates, local clocks
 
 ## Holiday Credit Packs, Auto-Reload & Team/Family Balances
 
-- **Prepaid packs (never expire, $0 connection fee):** $5 Quick Call, $10 Hold Queue, $25 Holiday Pack, $50 Expat/Business, $100 Power/Team -> https://internationalcall.co/pricing
+- **Prepaid packs (valid for 12 months, $0 connection fee):** $5 Quick Call, $10 Hold Queue, $25 Holiday Pack, $50 Expat/Business, $100 Power/Team -> https://internationalcall.co/pricing
 - **Auto-Reload (below $3):** Optional $10/$20/$25/$50 automatic refill before calls so 45-90 minute airline or bank queues never drop (turn off anytime, no subscription).
 - **Shared Family & Team Balances ($50/$100/$250/$500):** One shared balance for 2-20 people with individual join links and instant Stripe PDF VAT/EIN invoices -> https://internationalcall.co/teams
 - **Christmas 2026 & New Year 2027 Hubs:** https://internationalcall.co/call/christmas-calls-abroad | https://internationalcall.co/call/new-year-calls-abroad | https://internationalcall.co/call/holidays

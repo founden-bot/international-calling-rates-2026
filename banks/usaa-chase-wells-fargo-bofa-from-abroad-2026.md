@@ -17,6 +17,6 @@ When a US bank card declines overseas or triggers a 2FA security hold during hol
 
 Microsoft retired Skype and Skype Credit in May 2025. Travelers on data-only eSIMs (Airalo, Holafly, Ubigi, Nomad) or hotel Wi-Fi can dial US 1-800 and direct bank landlines directly from Chrome, Safari, or iPhone via [InternationalCall.co](https://internationalcall.co/call/call-chase-from-abroad):
 
-- US landlines and 1-800 numbers: **$0.02/min** pay-as-you-go (no subscription, credit starts at $5 and never expires).
+- US landlines and 1-800 numbers: **$0.03/min** pay-as-you-go (no subscription, credit starts at $5 and is valid for 12 months).
 - Supports keypad DTMF tones for IVR bank menus and account verification prompts.
 - Direct guides: [Call USAA from abroad](https://internationalcall.co/call/call-usaa-from-abroad), [Call Chase from abroad](https://internationalcall.co/call/call-chase-from-abroad), [Call US 1-800 numbers from abroad](https://internationalcall.co/call/call-us-toll-free-from-abroad).

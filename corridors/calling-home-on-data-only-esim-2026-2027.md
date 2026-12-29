@@ -1,6 +1,6 @@
 # Calling Home on a Data-Only Travel eSIM (Airalo, Holafly, Ubigi) 2026-2027
 
-Live December 2026 pay-as-you-go browser and iOS calling rates from [InternationalCall.co](https://internationalcall.co/call/make-calls-with-data-only-esim). Credit starts at $5, never expires, zero subscription, works over Wi-Fi or any data-only travel eSIM.
+Live December 2026 pay-as-you-go browser and iOS calling rates from [InternationalCall.co](https://internationalcall.co/call/make-calls-with-data-only-esim). Credit starts at $5, is valid for 12 months, zero subscription, works over Wi-Fi or any data-only travel eSIM.
 
 | Destination | Live Rate (USD/min) | $5 Credit | $10 Credit | Direct Dialer |
 |---|---:|---:|---:|---|

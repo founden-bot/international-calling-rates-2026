@@ -1,6 +1,6 @@
 # InternationalCall.co Desktop, Mobile & Web Calling Apps (December 2026)
 
-One account and one non-expiring prepaid credit balance (starting at **$5**, no subscription, no connection fee) works across every platform:
+One account and one prepaid credit balance (starting at **$5**, no subscription, no connection fee) works across every platform:
 
 | Platform | Install / Access Link | Quick Notes |
 |---|---|---|

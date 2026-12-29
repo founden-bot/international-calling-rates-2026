@@ -1,6 +1,6 @@
 # Calling the Philippines, Japan, South Korea, Hong Kong and APAC Over Christmas 2026
 
-Verified live December 2026 pay-as-you-go browser and iOS calling rates from [InternationalCall.co](https://internationalcall.co/call/philippines). Credit starts at $5, never expires, zero subscription, works over Wi-Fi or any data-only travel eSIM.
+Verified live December 2026 pay-as-you-go browser and iOS calling rates from [InternationalCall.co](https://internationalcall.co/call/philippines). Credit starts at $5, is valid for 12 months, zero subscription, works over Wi-Fi or any data-only travel eSIM.
 
 | Destination | Live Rate (USD/min) | $5 Credit | $10 Credit | Direct Dialer |
 |---|---:|---:|---:|---|

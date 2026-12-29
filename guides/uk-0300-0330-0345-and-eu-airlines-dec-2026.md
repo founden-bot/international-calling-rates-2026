@@ -1,6 +1,6 @@
 # UK 0300/0330/0345 & Winter Airline Overseas Calling Guide (December 16, 2026)
 
-Verified overseas geographic numbers and browser dialing instructions for UK 0300/0330/0345 non-geographic numbers and major European/Middle-East winter airlines. Dial straight from Chrome, Safari, or Edge over airport Wi-Fi or a travel eSIM starting from $5 prepaid credit (never expires, no subscription).
+Verified overseas geographic numbers and browser dialing instructions for UK 0300/0330/0345 non-geographic numbers and major European/Middle-East winter airlines. Dial straight from Chrome, Safari, or Edge over airport Wi-Fi or a travel eSIM starting from $5 prepaid credit (valid for 12 months, no subscription).
 
 - **UK 0300, 0330 & 0345 Numbers from Abroad:** https://internationalcall.co/call/uk-0300-0330-0345-from-abroad (drop the leading 0 and dial +44 300, +44 330, or +44 345, or use verified +44 overseas geographic alternatives for HMRC and UK banks)
 - **UK 0800 & 0808 Freephone Alternatives:** https://internationalcall.co/call/uk-freephone-from-abroad

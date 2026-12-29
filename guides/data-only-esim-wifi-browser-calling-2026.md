@@ -7,7 +7,7 @@ Data-only travel eSIMs (Airalo, Holafly, Saily, Nomad, Ubigi, Jetpac) provide 4G
 ## 3-Step Setup (Zero Carrier Roaming)
 1. **Keep Data Roaming OFF on your home SIM** (or use Airplane Mode + Wi-Fi).
 2. **Open [InternationalCall.co](https://internationalcall.co/) in Safari, Chrome, or Edge** (or install the iOS / Android app). No SIM swap, no SMS verification, and no subscription required.
-3. **Add prepaid credit from $5 (never expires) and dial** any landline, mobile, or US/Canada 1-800 number in 200+ countries.
+3. **Add prepaid credit from $5 (valid for 12 months) and dial** any landline, mobile, or US/Canada 1-800 number in 200+ countries.
 
 ## Data Usage & Live Per-Minute Rates (14 Dec 2026)
 - **eSIM data used:** ~0.5 to 1 MB per minute (a 20-minute airline rebooking call uses ~15 MB, under 2% of a 1 GB eSIM).

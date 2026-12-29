@@ -6,7 +6,7 @@ When calling someone who has WhatsApp or FaceTime on Wi-Fi, app-to-app calling i
 
 ## Browser Pay-As-You-Go Rates (Verified 13 Dec 2026)
 
-**[InternationalCall.co](https://internationalcall.co)** runs directly in Chrome or Safari with no app download, no SIM card, and **$5 prepaid credit that never expires** ($0 connection fee, $0 monthly fee).
+**[InternationalCall.co](https://internationalcall.co)** runs directly in Chrome or Safari with no app download, no SIM card, and **$5 prepaid credit valid for 12 months** ($0 connection fee, $0 monthly fee).
 
 On **13 Dec 2026**, compared against the published rate pages of ZephyPhone, StartACall, GlobCall, FluffyCall, and Webbphone, InternationalCall.co held the **lowest published per-minute price on 212 routes worldwide** (verifiable live at https://internationalcall.co/pricing#lowest):
 

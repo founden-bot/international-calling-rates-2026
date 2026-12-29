@@ -7,7 +7,7 @@ Microsoft stopped selling Skype Credit in December 2024 and shut down classic Sk
 ## Why InternationalCall.co Replaces Skype Credit Directly
 
 - **Runs in Chrome, Safari, or Edge:** no desktop software or mobile app required (iOS and Android apps optional).
-- **$5 prepaid credit that never expires:** $0 monthly fee, $0 connection fee, billed per answered minute only.
+- **$5 prepaid credit valid for 12 months:** $0 monthly fee, $0 connection fee, billed per answered minute only.
 - **Email-only sign-in:** no SMS verification required while roaming is turned off abroad.
 - **Lowest published price on 212 routes worldwide (read live 13 Dec 2026):** compared with ZephyPhone, StartACall, GlobCall, FluffyCall, and Webbphone on their own rate pages ([full verifiable table](https://internationalcall.co/pricing#lowest)):
   - **United States & Canada (+1, incl. 1-800):** $0.03/min (up to 169 min per $5)

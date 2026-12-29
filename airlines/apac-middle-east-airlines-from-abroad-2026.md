@@ -21,5 +21,5 @@
 
 ## How It Works
 - **No password needed to start:** open the browser dialer on Wi-Fi or a data-only travel eSIM, see the exact rate before ringing, pay once from $5 via Apple Pay, Google Pay, or card.
-- **Credit never expires, zero subscription:** pay strictly for answered minutes.
+- **Credit is valid for 12 months, zero subscription:** pay strictly for answered minutes.
 - **10% reader discount:** enter **`TRAVEL10`** (or click any link above).

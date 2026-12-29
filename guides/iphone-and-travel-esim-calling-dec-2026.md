@@ -9,7 +9,7 @@
 
 Data-only travel eSIM providers (Airalo, Holafly, Saily, Nomad, Ubigi, Jetpac) provide mobile data abroad without a local voice number. Messaging apps (WhatsApp, FaceTime) only call app-to-app and cannot dial standard landlines, bank fraud desks, hotel front desks, or US 1-800 toll-free lines. Microsoft retired Skype and Skype Credit in May 2025, and free Microsoft Teams cannot ring phone numbers.
 
-InternationalCall.co routes ordinary PSTN phone calls over Wi-Fi or travel eSIM data (~0.5 to 1 MB/min, roughly 15 MB for a 20-minute hold) with full DTMF touch-tone keypad menus, $5 non-expiring prepaid credit, zero subscription, and one shared balance across the native iPhone App Store app, Android Google Play app, and any web browser.
+InternationalCall.co routes ordinary PSTN phone calls over Wi-Fi or travel eSIM data (~0.5 to 1 MB/min, roughly 15 MB for a 20-minute hold) with full DTMF touch-tone keypad menus, $5 prepaid credit valid for 12 months, zero subscription, and one shared balance across the native iPhone App Store app, Android Google Play app, and any web browser.
 
 ## Verified December 2026 Per-Minute Calling Rates (Landline / Mobile)
 

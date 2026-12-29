@@ -1,6 +1,6 @@
 # Calling Mexico, Brazil and Latin America for Nochebuena and NYE 2026-2027
 
-Verified live December 2026 pay-as-you-go browser and iOS calling rates from [InternationalCall.co](https://internationalcall.co/call/mexico). Credit starts at $5, never expires, zero subscription, works over Wi-Fi or any data-only travel eSIM.
+Verified live December 2026 pay-as-you-go browser and iOS calling rates from [InternationalCall.co](https://internationalcall.co/call/mexico). Credit starts at $5, is valid for 12 months, zero subscription, works over Wi-Fi or any data-only travel eSIM.
 
 | Destination | Live Rate (USD/min) | $5 Credit | $10 Credit | Direct Dialer |
 |---|---:|---:|---:|---|

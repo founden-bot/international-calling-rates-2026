@@ -8,7 +8,7 @@ Microsoft stopped selling Skype Credit in December 2024 and retired consumer Sky
 
 | Feature / Route | InternationalCall.co | Other Browser Dialers (ZephyPhone, StartACall, GlobCall, FluffyCall, Webbphone) |
 |---|---|---|
-| Minimum prepaid top-up | **$5** (never expires) | $5-$10 typical |
+| Minimum prepaid top-up | **$5** (valid for 12 months) | $5-$10 typical |
 | Monthly subscription / connection fee | **$0 / $0** | $0 typical |
 | Germany (Landline / Mobile) | **$0.05 / $0.08/min** | Next lowest $0.06 / $0.13/min |
 | France (Landline / Mobile) | **$0.04 / $0.07/min** | Next lowest $0.04 / $0.13/min |

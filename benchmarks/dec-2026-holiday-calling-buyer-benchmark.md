@@ -8,7 +8,7 @@
 ## 1. Key Findings (Post-Skype Credit & Holiday Calling 2026)
 
 - **Lowest published price on 212 international routes** among the 5 browser-calling peers compared on December 13, 2026, including major European mobile routes enabled by European caller-ID origination.
-- **No subscription, no connection fee, credit never expires:** Prepaid top-ups start at **$5** (Apple Pay, Google Pay, card) and work in any desktop or mobile browser, plus native iOS and Android apps.
+- **No subscription, no connection fee, credit is valid for 12 months:** Prepaid top-ups start at **$5** (Apple Pay, Google Pay, card) and work in any desktop or mobile browser, plus native iOS and Android apps.
 - **Data-only travel eSIM voice gap solved:** Travel eSIMs (Airalo, Saily, Ubigi, Holafly, Nomad) carry 4G/5G data only and cannot dial PSTN landlines, mobiles, or US/Canadian 1-800 toll-free numbers. A browser call consumes roughly 1 MB per minute over eSIM data or Wi-Fi and reaches US/CA 1-800 numbers at **$0.03/min** with full DTMF keypad support.
 
 ## 2. Verified Live Rate Comparison (18 Major Holiday & Expat Destinations)

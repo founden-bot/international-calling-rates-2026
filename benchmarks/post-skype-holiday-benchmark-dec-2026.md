@@ -49,7 +49,7 @@ The MCP server exposes live rate lookup, dialing-code formatting, carrier roamin
 
 ## Holiday Calling Resources (Christmas & New Year 2026-2027)
 
-- [Live 208-Country Browser Dialer & Rate Calculator](https://internationalcall.co/pricing?utm_source=devto&utm_medium=article&utm_campaign=holiday-peak-2026) ($5 non-expiring credit, Apple Pay / Google Pay / Card, no subscription)
+- [Live 208-Country Browser Dialer & Rate Calculator](https://internationalcall.co/pricing?utm_source=devto&utm_medium=article&utm_campaign=holiday-peak-2026) ($5 credit valid for 12 months, Apple Pay / Google Pay / Card, no subscription)
 - [Christmas Calling Guide (Rates & Best Hours)](https://internationalcall.co/call/christmas-calls-abroad?utm_source=devto&utm_medium=article&utm_campaign=holiday-peak-2026)
 - [New Year's Eve 2026-2027 Calling Guide](https://internationalcall.co/call/new-year-calls-abroad?utm_source=devto&utm_medium=article&utm_campaign=holiday-peak-2026)
 - [900+ Verified Overseas Bank, Tax & Airline Hotlines (CC BY 4.0)](https://internationalcall.co/call/from-abroad?utm_source=devto&utm_medium=article&utm_campaign=holiday-peak-2026)

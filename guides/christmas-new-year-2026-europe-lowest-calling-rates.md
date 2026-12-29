@@ -4,7 +4,7 @@ Updated: **14 December 2026** (peer rates read 13 December 2026 across ZephyPhon
 Source & live calculator: [https://internationalcall.co/pricing#lowest](https://internationalcall.co/pricing#lowest) | [Christmas 2026 Calling Hub](https://internationalcall.co/call/christmas-calls-abroad)
 
 ## Key Facts (Pay-As-You-Go, No Subscription)
-- **Model:** Prepaid calling credit from **$5** that **never expires**, **$0 monthly fee**, **$0 connection fee**, billed per answered minute only.
+- **Model:** Prepaid calling credit from **$5**, **valid for 12 months**, **$0 monthly fee**, **$0 connection fee**, billed per answered minute only.
 - **No app on the recipient side:** Works to ordinary family landlines and mobiles in 200+ countries from Chrome, Safari, Edge, iPhone App Store, or Google Play over Wi-Fi or a data-only travel eSIM (~1 MB/min).
 - **Verified benchmark:** Lowest published per-minute rate on **212 routes worldwide** (including **29 of 46 major holiday routes**) after activating European caller ID routing.
 

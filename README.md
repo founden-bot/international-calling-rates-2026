@@ -8,7 +8,7 @@
 **Publisher:** [InternationalCall.co](https://internationalcall.co/) (O-mega Enterprise, Inc.)
 **Coverage:** 208 callable international destinations (landlines, mobiles, and US/Canada 1-800 toll-free corridors)
 **Starting rate:** **$0.03/min** (US, Canada, UK, Mexico, Italy, and Portugal landlines)
-**Prepaid credit:** From **$5** (credit never expires, no subscription, $0 connection fee, $0 for unanswered calls)
+**Prepaid credit:** From **$5** (credit is valid for 12 months, no subscription, $0 connection fee, $0 for unanswered calls)
 **Instant Browser Dialer (Chrome, Safari, Edge, no app or SIM required):** [https://internationalcall.co/](https://internationalcall.co/)
 **Pricing & Full Lowest-Route Comparison Table:** [https://internationalcall.co/pricing#lowest](https://internationalcall.co/pricing#lowest)
 **iPhone App:** [App Store](https://apps.apple.com/app/id6841345946) | **Android App:** [Google Play](https://play.google.com/store/apps/details?id=co.internationalcall.app)
@@ -126,7 +126,7 @@ Compared live on **13 Dec 2026** against the per-minute rates published on the o
   - [InternationalCall.co vs GlobCall](https://internationalcall.co/vs/globcall) (10x cheaper on German mobiles, 12x-16x cheaper on Netherlands)
   - [InternationalCall.co vs Webbphone](https://internationalcall.co/vs/webbphone) (10x cheaper on Canada & German mobiles, 12x-16x cheaper on Netherlands)
   - [InternationalCall.co vs StartACall](https://internationalcall.co/vs/startacall) (35% lower to US/Canada, 40%-56% lower on European mobiles)
-  - [InternationalCall.co vs ZephyPhone](https://internationalcall.co/vs/zephyphone) (lower across 212 verified corridors with non-expiring credit)
+  - [InternationalCall.co vs ZephyPhone](https://internationalcall.co/vs/zephyphone) (lower across 212 verified corridors with credit valid for 12 months)
   - [InternationalCall.co vs FluffyCall](https://internationalcall.co/vs/fluffycall) (lower on US/Canada and major European corridors)
 
 ## December 19, 2026 iPhone & Travel eSIM Calling Update

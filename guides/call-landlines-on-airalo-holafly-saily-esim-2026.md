@@ -9,7 +9,7 @@ Data-only travel eSIMs from Airalo, Holafly, Saily, Nomad, and Ubigi do not incl
 **[InternationalCall.co](https://internationalcall.co/call/make-calls-with-data-only-esim)** places WebRTC calls straight from Safari or Chrome using roughly **1 MB of eSIM data per minute**:
 
 - **Works with your home SIM switched off:** sign in with email only (no SMS verification needed).
-- **$5 prepaid credit that never expires:** no subscription, no connection fee, no app install.
+- **$5 prepaid credit valid for 12 months:** no subscription, no connection fee, no app install.
 - **2,600+ verified bank, airline, and government overseas numbers** with live local opening hours: https://internationalcall.co/call/from-abroad
 - **Lowest published price on 212 routes worldwide (verified 13 Dec 2026)** across six browser-calling services ([full table](https://internationalcall.co/pricing#lowest)):
   - US & Canada (+1, including 1-800): $0.03/min

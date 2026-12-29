@@ -9,7 +9,7 @@ Verified December 14, 2026 live browser rates with European caller-ID routing:
 - **Poland (Wigilia) & Romania:** $0.06/$0.12 & $0.06 -> https://internationalcall.co/blog/call-poland-romania-wigilia-christmas-2026-lowest-rates
 - **Netherlands & Ireland:** $0.04/$0.05 & $0.09/$0.16 -> https://internationalcall.co/blog/call-netherlands-ireland-christmas-2026-lowest-browser-rates
 
-## Access Across Every Device (One Non-Expiring Balance From $5)
+## Access Across Every Device (One Prepaid Balance From $5)
 - Web Browser: https://internationalcall.co/call/christmas-calls-abroad | Live 5-Peer Benchmark: https://internationalcall.co/pricing#lowest
 - Windows App: https://apps.microsoft.com/detail/9NJJVVF0Z2KC (`winget install 9NJJVVF0Z2KC`)
 - iPhone App: https://apps.apple.com/app/id6841345946 | Android App: https://play.google.com/store/apps/details?id=co.internationalcall.app

@@ -1,6 +1,6 @@
 # New Year 2027 International Calling Rates & Midnight Time-Zone Benchmark (December 16, 2026)
 
-Live browser-calling per-minute rates verified on **December 16, 2026** from the [InternationalCall.co](https://internationalcall.co/call/new-year-calls-abroad) public rate API (`/api/v1/rates`). All calls dial ordinary home landlines and mobile phones worldwide over Wi-Fi or a travel eSIM with no app needed on the receiving side, prepaid credit starting at $5 (never expires), and zero subscription.
+Live browser-calling per-minute rates verified on **December 16, 2026** from the [InternationalCall.co](https://internationalcall.co/call/new-year-calls-abroad) public rate API (`/api/v1/rates`). All calls dial ordinary home landlines and mobile phones worldwide over Wi-Fi or a travel eSIM with no app needed on the receiving side, prepaid credit starting at $5 (valid for 12 months), and zero subscription.
 
 - **New Year 2027 Calling Hub:** https://internationalcall.co/call/new-year-calls-abroad
 - **Christmas 2026 Calling Hub:** https://internationalcall.co/call/christmas-calls-abroad

@@ -13,7 +13,7 @@ Holiday money transfers, locked PayPal accounts, and stolen-iPhone Apple Account
 
 ## How to Call From Any Laptop or Backup Phone
 
-Open [InternationalCall.co](https://internationalcall.co/call/call-western-union-from-abroad) in Chrome or Safari over Wi-Fi or eSIM data. Even if your phone was lost or your carrier SIM is blocked, you can dial support from any borrowed browser with full DTMF keypad support and pay-as-you-go credit starting at $5 (no monthly plan, never expires).
+Open [InternationalCall.co](https://internationalcall.co/call/call-western-union-from-abroad) in Chrome or Safari over Wi-Fi or eSIM data. Even if your phone was lost or your carrier SIM is blocked, you can dial support from any borrowed browser with full DTMF keypad support and pay-as-you-go credit starting at $5 (no monthly plan, valid for 12 months).
 
 - [Call Western Union from abroad](https://internationalcall.co/call/call-western-union-from-abroad)
 - [Call PayPal from abroad](https://internationalcall.co/call/call-paypal-from-abroad)

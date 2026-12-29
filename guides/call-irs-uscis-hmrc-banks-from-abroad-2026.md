@@ -23,4 +23,4 @@ Domestic toll-free prefixes (US 1-800, UK 0800, AU 1300/1800, DE 0800, FR 3939/0
 
 ## Cost Comparison: 45-Minute Bank or Tax Hold
 - **Carrier roaming ($2.00/min or $12/day pass):** $12.00 to $90.00
-- **InternationalCall.co (US/UK/CA $0.03/min):** **$1.35** (prepaid from $5, credit never expires, no subscription)
+- **InternationalCall.co (US/UK/CA $0.03/min):** **$1.35** (prepaid from $5, credit is valid for 12 months, no subscription)

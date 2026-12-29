@@ -1,6 +1,6 @@
 # International Students & Study-Abroad Calling Guide (Winter 2026-2027)
 
-Students abroad on campus Wi-Fi or data-only travel eSIMs (Airalo, Saily, Ubigi, Holafly, Nomad) can call home landlines, grandparents, immigration agencies, and bank fraud desks directly in any browser, Windows laptop (`winget install 9NJJVVF0Z2KC`), iPhone, or Android phone from $5 prepaid credit that never expires.
+Students abroad on campus Wi-Fi or data-only travel eSIMs (Airalo, Saily, Ubigi, Holafly, Nomad) can call home landlines, grandparents, immigration agencies, and bank fraud desks directly in any browser, Windows laptop (`winget install 9NJJVVF0Z2KC`), iPhone, or Android phone from $5 prepaid credit valid for 12 months.
 
 ## Essential Verified 2026 Student & Expat Calling Dossiers
 - Study Abroad Hub: https://internationalcall.co/call/student-abroad
