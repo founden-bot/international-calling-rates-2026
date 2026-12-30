@@ -54,3 +54,10 @@ All numbers below are verified official overseas lines. Calls over browser Wi-Fi
 
 - iPhone (App Store): https://apps.apple.com/app/id6841345946
 - Android (Google Play): https://play.google.com/store/apps/details?id=co.internationalcall.app
+
+## Clickable PDF Handbooks (7 Languages, CC BY 4.0)
+
+- **Zenodo Permanent DOI (EN, ES, FR, DE, PT, JA, KO):** https://zenodo.org/records/25798534 (`10.5281/zenodo.25798534`)
+- **Hugging Face Dataset (PDFs + Markdown):** https://huggingface.co/datasets/internationalcall/january-2027-multilingual-overseas-hotlines
+  - Japanese PDF (29 clickable links): https://huggingface.co/datasets/internationalcall/january-2027-multilingual-overseas-hotlines/resolve/main/pdfs/January-2027-Guide-JA-Banks-Tax-Airlines-Abroad.pdf
+  - Korean PDF (30 clickable links): https://huggingface.co/datasets/internationalcall/january-2027-multilingual-overseas-hotlines/resolve/main/pdfs/January-2027-Guide-KO-Banks-Tax-Airlines-Abroad.pdf
