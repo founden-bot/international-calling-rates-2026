@@ -1,0 +1,25 @@
+iso2,country,browser_landline_usd_per_min,browser_mobile_usd_per_min,browser_20min_landline_usd,browser_20min_mobile_usd,att_pay_per_use_usd_per_min,att_20min_pay_per_use_usd,verizon_payg_low_usd_per_min,verizon_payg_high_usd_per_min,att_verizon_day_pass_usd,common_urgent_use_cases,cost_comparison_url,business_call_button_url,measured_utc
+AU,Australia,0.05,0.13,1.0,2.6,4.0,80.0,1.79,2.99,12.0,"ATO, Australian banks, airlines & boutique hotels",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+GB,United Kingdom,0.03,0.06,0.6,1.2,4.0,80.0,1.79,2.99,12.0,"HMRC, UK banks, NHS & London legal/tax desks",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+US,United States,0.03,0.03,0.6,0.6,4.0,80.0,1.79,2.99,12.0,"IRS, US banks, airlines & US expat CPAs",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+SG,Singapore,0.08,0.1,1.6,2.0,4.0,80.0,1.79,2.99,12.0,"Singapore banks, clinics & relocation agencies",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+ES,Spain,0.04,0.09,0.8,1.8,4.0,80.0,1.79,2.99,12.0,"AEAT, Spanish banks, IVF clinics & hotels",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+PT,Portugal,0.03,0.09,0.6,1.8,4.0,80.0,1.79,2.99,12.0,"AIMA, Portuguese banks, relocation & Algarve resorts",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+IT,Italy,0.03,0.08,0.6,1.6,4.0,80.0,1.79,2.99,12.0,"Italian banks, hotels & municipal offices",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+FR,France,0.04,0.07,0.8,1.4,4.0,80.0,1.79,2.99,12.0,"French banks, Air France, clinics & ski hotels",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+CH,Switzerland,0.08,0.3,1.6,6.0,4.0,80.0,1.79,2.99,12.0,"Swiss banks, private clinics & Alpine hotels",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+NL,Netherlands,0.04,0.05,0.8,1.0,4.0,80.0,1.79,2.99,12.0,"Belastingdienst, KLM & Amsterdam relocation desks",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+IE,Ireland,0.09,0.16,1.8,3.2,4.0,80.0,1.79,2.99,12.0,"Irish Revenue, banks & relocation teams",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+JP,Japan,0.13,0.31,2.6,6.2,4.0,80.0,1.79,2.99,12.0,"Japanese banks, airlines, clinics & ryokans",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+MX,Mexico,0.03,0.03,0.6,0.6,2.0,40.0,0.99,0.99,12.0,"Mexican dental clinics, resorts & family lines",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+CR,Costa Rica,0.09,0.21,1.8,4.2,4.0,80.0,1.79,2.99,12.0,Dental clinics & eco-lodges,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+TH,Thailand,0.17,0.17,3.4,3.4,4.0,80.0,1.79,2.99,12.0,Bangkok & Phuket international hospitals & hotels,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+GR,Greece,0.04,0.13,0.8,2.6,4.0,80.0,1.79,2.99,12.0,IVF clinics & island boutique hotels,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+NZ,New Zealand,0.06,0.14,1.2,2.8,4.0,80.0,1.79,2.99,12.0,"Banks, lodges & immigration offices",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+BR,Brazil,0.06,0.12,1.2,2.4,4.0,80.0,1.79,2.99,12.0,"Brazilian banks, CPF & family numbers",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+SA,Saudi Arabia,0.29,0.52,5.8,10.4,4.0,80.0,1.79,2.99,12.0,"Regional banking, business & family lines",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+VG,British Virgin Islands,0.67,0.78,13.4,15.6,4.0,80.0,1.79,2.99,12.0,"Offshore banking, corporate registries & resorts",https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+CZ,Czechia,0.07,0.09,1.4,1.8,4.0,80.0,1.79,2.99,12.0,Prague IVF & dental clinics,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+HU,Hungary,0.03,0.11,0.6,2.2,4.0,80.0,1.79,2.99,12.0,Budapest dental implant clinics,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+PL,Poland,0.06,0.12,1.2,2.4,4.0,80.0,1.79,2.99,12.0,Krakow & Warsaw dental clinics & family lines,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
+CY,Cyprus,0.35,0.28,7.0,5.6,4.0,80.0,1.79,2.99,12.0,International fertility clinics & business desks,https://internationalcall.co/call/cost,https://internationalcall.co/business/call-button,2027-01-01
